@@ -21,6 +21,7 @@ Une fois l'appel terminé
 
 ## Quitter un état vers un autre
 ### Dans l'évenement onStateUpdate
+### Avec les conditions de _leaveStateChecks
 ### Créer une transition dansle graph du FSM
 
 ## Ajouter une FSM sur un Objet
