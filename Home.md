@@ -9,6 +9,7 @@ Pour informations : le script start lance la commande `electron .`
 
 
 ## Comprehension concepts de LGM
+### les Machines d'Etats
 * [Les Automates Finis (FSM)](https://github.com/Cyril5/clight-game-maker/wiki/Les-Automates-Finis-(FSM))
 * [Les États d'Automates Finis (State FSM)](https://github.com/Cyril5/clight-game-maker/wiki/Les-Etats-d'Automates-Finis)
 * [Ordres d'executions des évenments des FSM et des States](https://github.com/Cyril5/clight-game-maker/wiki/%C3%89v%C3%A9nements-des-Automates-Finis-(FSM))
