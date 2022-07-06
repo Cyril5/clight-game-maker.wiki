@@ -17,5 +17,6 @@ Pour informations : le script start lance la commande `electron .`
 
 ## TODO List & Road Map
 Vous pouvez suivre l'avancé du projet sur [Trello](https://trello.com/invite/b/pmIEW7yd/bd11b08e4cae7693f1d6b1b1345d55a9/lusine-game-maker-clight-javascirpt-game-maker)
+Pour toutes signalement de problèmes ou bugs je vous invite à créer une issue ici : https://github.com/Cyril5/clight-game-maker/issues
 
 
