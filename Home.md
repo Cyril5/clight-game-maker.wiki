@@ -1,5 +1,13 @@
 # Bienvenue sur le wiki de Lusin(e) Game Maker Alpha 0.1!
 
+## Installation de la l'application Web App Desktop
+La version StandAlone (Windows, Mac, Linux n'est pas encore disponible mais vous pouvez lancer l'éditeur en exécutant le script npm start
+* Dans le dossier ouvrez un terminal sous Visual Studio Code et lancez la commande : `npm install` pour installer toutes les dépendances nécéssaire au fonctionnement de l'application : _**ElectronJS, ThreeJS et Blockly**_.
+
+* Une fois terminée lancer le script `npm run start` pour lancer l'application Web avec ElectronJS.
+Pour informations : le script start lance la commande `electron .`
+
+
 ## Comprehension concepts de LGM
 * [Les Automates Finis (FSM)](https://github.com/Cyril5/clight-game-maker/wiki/Les-Automates-Finis-(FSM))
 * Les Etats d'Automate Fini (States)
