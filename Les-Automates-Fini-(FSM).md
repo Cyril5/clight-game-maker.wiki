@@ -20,9 +20,13 @@ Ce code stock toutes les instructions qui faudra lancé au moment on entre dans 
 Une fois l'appel terminé 
 
 ## Quitter un état vers un autre
+Pour sortir de son état actuel pour aller vers un autre il vous faut une conditions pour autoriser la sortie.
+La transition se fait avec un ensemble contenant l'action : _**"Sortir vers l'état" dans un If (Si)**_
 ### Dans l'évenement onStateUpdate
-### Avec les conditions de _leaveStateChecks
-### Créer une transition dansle graph du FSM
+![image](https://user-images.githubusercontent.com/73618602/177558961-efee78fa-7e69-4108-a3f5-d74594e2eb9a.png)
+
+### Avec les conditions de _leaveStateChecks (En cours)
+### Créer une transition dans le graph du FSM (Pas encore disponible)
 
 ## Ajouter une FSM sur un Objet
 Dans la version 0.1.0 de notre editeur, il y a déjà une FSM attaché à notre objet.
