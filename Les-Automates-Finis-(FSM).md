@@ -24,6 +24,9 @@ Cette boucle est exécuté plusieurs fois par secondes comme la boucle update() 
 
 Notez que vous êtes pas obligé de créer un état pour boucler sur des actions : vous pouvez le faire directement sur le block "Toujours" du FSM en lui même. [Lisez cet article pour en savoir plus](https://github.com/Cyril5/clight-game-maker/wiki/%C3%89v%C3%A9nements-des-Automates-Finis-(FSM))
 
+Justement dans notre schéma du début nous testons dans chaques états si l'ennemi à encore de la vie avant de transiter vers l'état **"Mourir"**.
+Nous pouvons éviter cette répétition en comparant la vie de notre zombie dans la boucle **"Toujours"** du FSM.
+
 ## Quitter un état vers un autre
 Pour sortir de son état actuel pour aller vers un autre il vous faut une conditions pour autoriser la sortie.
 La transition se fait avec un ensemble contenant l'action : _**"Sortir vers l'état" dans un If (Si)**_
