@@ -5,5 +5,7 @@ L'avantage d'une FSM c'est qu'on peut être dans un seul état à la fois et sor
 
 ![image](https://user-images.githubusercontent.com/73618602/177547655-d9ddfaf8-92e0-456c-b2a6-4685fcbd55b6.png)
 
-
+Dans l'état "poursuite" notre ennemi compare si la distance avec le joueur est inférieur à 1m afin de pourvoir l'attaquer avec un coup de griffe.
+Si la condition est vrai alors notre zombie passera en mode attaque et quittera son état actuel ("Poursuite")
+ 
 
