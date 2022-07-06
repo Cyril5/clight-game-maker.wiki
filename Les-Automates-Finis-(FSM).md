@@ -18,6 +18,7 @@ Au moment de la transition vers l'état suivant : le code de l'Etat précédent 
   // Une série d'instructions écrites quand on rajoute des blocks dans l'évenement
 }
  `
+
 Ce code stock toutes les instructions qui faudra lancé au moment on entre dans l'état.
 Une fois l'appel terminé : notre état boucle sur l'évenement : onUpdateState() -> "Toujours dans l'état" : Tant qu'on ne quitte pas l'état actuel.
 Cette boucle est exécuté plusieurs fois par secondes comme la boucle update() de notre FSM.
