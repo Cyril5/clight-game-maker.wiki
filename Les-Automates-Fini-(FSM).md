@@ -22,5 +22,8 @@ Ce code stock toutes les instructions qui faudra lancé au moment on entre dans 
 Dans la version 0.1.0 de notre editeur, il y a déjà une FSM attaché à notre objet.
 A la suite vous pourrez rajouter des FSM sur le même objet est décidé celle que vous voulez activé au moment du démarrage du jeu.
 
- 
+## Ajouter un état sur la FSM de l'objet
+
+![image](https://user-images.githubusercontent.com/73618602/177556544-29ecd390-074d-4fff-90f1-7fcc23bb9967.png)
+
 
