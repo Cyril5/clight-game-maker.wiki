@@ -7,7 +7,7 @@ L'avantage d'une FSM c'est qu'on peut être dans un seul état à la fois et sor
 
 Dans l'état "poursuite" notre ennemi compare si la distance avec le joueur est inférieur à 1m afin de pourvoir l'attaquer avec un coup de griffe.
 Si la condition est vrai alors notre zombie passera en mode attaque et quittera son état actuel ("Poursuite").
-Au moment de la transition vers l'état suivant : le code de l'Etat précédent n'est plus exécuté mais le code de l'état suivant commence ces premières instructions dans le block de l'évenement _**"onStartState() -> Lorsqu'on entre dans l'état"**_.
+Au moment de la transition vers l'état suivant : le code de l'Etat précédent n'est plus exécuté mais le code de l'état suivant commence ces premières instructions suite à l'appel de l'évenement _**"onStartState() -> Lorsqu'on entre dans l'état"**_.
 
 ![image](https://user-images.githubusercontent.com/73618602/177553434-b592cdb6-6877-4477-b903-b50f25471c0b.png)
 
