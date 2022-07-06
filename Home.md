@@ -3,5 +3,6 @@
 ## Comprehension concepts de Lusine Game Maker (LGM3)
 * Les Automates Fini (FSM)
 * Les Etats d'Automate Fini (States)
+* [Ordres d'executions des évenments des FSM et des States](https://github.com/Cyril5/clight-game-maker/wiki/Ordres-executions-des-Automates-Fini-et-des-Etats-d'Automates-Fini)
 
 
