@@ -1,3 +1,3 @@
-# Bienvenue sur le wiki de Lusin(e) Game Maker 1.0.
+# Bienvenue sur le wiki de Lusin(e) Game Maker Alpha 0.1!
 
 
