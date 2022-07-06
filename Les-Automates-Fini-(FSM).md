@@ -12,6 +12,7 @@ Au moment de la transition vers l'état suivant : le code de l'Etat précédent 
 ![image](https://user-images.githubusercontent.com/73618602/177553434-b592cdb6-6877-4477-b903-b50f25471c0b.png)
 
 `this.onEnterState = () => {
+  window.alert('Coup de poing !!');
   // Une série d'instructions écrites quand on rajoute des blocks dans l'évenement
 }
  `
