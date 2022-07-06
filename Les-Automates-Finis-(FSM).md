@@ -1,3 +1,5 @@
+Pour qu'on puisse intéragir avec nos ojets dynamiques de notre scène : nous devons utiliser au moins une FSM sur l'objet.
+
 Une FINITE STATE MACHINE contient un ou plusieurs états mais il peut être que dans un seul à la fois. 
 
 Prenons maintenant cet exemple d'une Machine d'états pour un Zombie qui peut patrouiller,poursuivre ou attaquer le joueur en fonction de la distance.
@@ -17,7 +19,10 @@ Au moment de la transition vers l'état suivant : le code de l'Etat précédent 
 }
  `
 Ce code stock toutes les instructions qui faudra lancé au moment on entre dans l'état.
-Une fois l'appel terminé 
+Une fois l'appel terminé : notre état boucle sur l'évenement : onUpdateState() -> "Toujours dans l'état" : Tant qu'on ne quitte pas l'état actuel.
+Cette boucle est exécuté plusieurs fois par secondes comme la boucle update() de notre FSM.
+
+Notez que vous êtes pas obligé de créer un état pour boucler sur des actions : vous pouvez le faire directement sur le block "Toujours" du FSM en lui même.
 
 ## Quitter un état vers un autre
 Pour sortir de son état actuel pour aller vers un autre il vous faut une conditions pour autoriser la sortie.
