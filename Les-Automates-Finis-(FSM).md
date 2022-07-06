@@ -22,7 +22,7 @@ Ce code stock toutes les instructions qui faudra lancé au moment on entre dans 
 Une fois l'appel terminé : notre état boucle sur l'évenement : onUpdateState() -> "Toujours dans l'état" : Tant qu'on ne quitte pas l'état actuel.
 Cette boucle est exécuté plusieurs fois par secondes comme la boucle update() de notre FSM.
 
-Notez que vous êtes pas obligé de créer un état pour boucler sur des actions : vous pouvez le faire directement sur le block "Toujours" du FSM en lui même.
+Notez que vous êtes pas obligé de créer un état pour boucler sur des actions : vous pouvez le faire directement sur le block "Toujours" du FSM en lui même. [Lisez cet article pour en savoir plus](https://github.com/Cyril5/clight-game-maker/wiki/Evenements-des-Automates-Finis-(FSM))
 
 ## Quitter un état vers un autre
 Pour sortir de son état actuel pour aller vers un autre il vous faut une conditions pour autoriser la sortie.
