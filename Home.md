@@ -1,7 +1,7 @@
 # Bienvenue sur le wiki de Lusin(e) Game Maker Alpha 0.1!
 
-## Comprehension concepts de Lusine Game Maker (LGM3)
-* [Les Automates Finis (FSM)](https://github.com/Cyril5/clight-game-maker/wiki/Les-Automates-Fini-(FSM))
+## Comprehension concepts de LGM
+* [Les Automates Finis (FSM)](https://github.com/Cyril5/clight-game-maker/wiki/Les-Automates-Finis-(FSM))
 * Les Etats d'Automate Fini (States)
 * [Ordres d'executions des évenments des FSM et des States](https://github.com/Cyril5/clight-game-maker/wiki/%C3%89v%C3%A9nements-des-Automates-Finis-(FSM))
 
