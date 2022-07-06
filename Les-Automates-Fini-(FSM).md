@@ -17,6 +17,11 @@ Au moment de la transition vers l'état suivant : le code de l'Etat précédent 
 }
  `
 Ce code stock toutes les instructions qui faudra lancé au moment on entre dans l'état.
+Une fois l'appel terminé 
+
+## Quitter un état vers un autre
+### Dans l'évenement onStateUpdate
+### Créer une transition dansle graph du FSM
 
 ## Ajouter une FSM sur un Objet
 Dans la version 0.1.0 de notre editeur, il y a déjà une FSM attaché à notre objet.
