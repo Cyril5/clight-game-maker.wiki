@@ -18,7 +18,7 @@ Au moment de la transition vers l'état suivant : le code de l'Etat précédent 
  `
 Ce code stock toutes les instructions qui faudra lancé au moment on entre dans l'état.
 
-##Ajouter une FSM sur un Objet
+## Ajouter une FSM sur un Objet
 Dans la version 0.1.0 de notre editeur, il y a déjà une FSM attaché à notre objet.
 A la suite vous pourrez rajouter des FSM sur le même objet est décidé celle que vous voulez activé au moment du démarrage du jeu.
 
