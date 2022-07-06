@@ -1,5 +1,3 @@
-# Ordres executions des Automates Fini et des Etats d'Automates Fini.
-
 ## Automates Fini (FSM)
 1. init();
 2. start();
