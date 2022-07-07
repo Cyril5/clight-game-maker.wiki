@@ -16,12 +16,6 @@ Pour informations : le script start lance la commande `electron .`
 * Clic Droit enfoncé pour déplacer la caméra verticalement et horizontalement
 
 ### Objets
-ALPHA 0.1.0
-* Pour sélectionner un autre objet utilisez la commande : `selectObject(GameObject.findById(x)); `
-
-dans la zone au dessus du bouton **"Execute Command"**
-remplacer x par l'id de l'objet que vous voulez sélectionner (les id sont idiqués dans la zone de texte en dessous de la vue 3d).
-Par défault l'objet sélectionné est l'objet PlayerCar ayant l'id numéro 4. 
 
 ### les Machines d'Etats
 * [Les Automates Finis (FSM)](https://github.com/Cyril5/clight-game-maker/wiki/Les-Automates-Finis-(FSM))
