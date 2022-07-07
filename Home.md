@@ -9,6 +9,12 @@ Pour informations : le script start lance la commande `electron .`
 
 
 ## Comprehension concepts de LGM
+
+### Contrôles de la camera
+* Clic gauche enfoncé pour tourner la caméra
+* Molette de la souris pour zoomer
+* Clic Droit enfoncé pour déplacer la caméra verticalement et horizontalement
+
 ### les Machines d'Etats
 * [Les Automates Finis (FSM)](https://github.com/Cyril5/clight-game-maker/wiki/Les-Automates-Finis-(FSM))
 * [Les États d'Automates Finis (State FSM)](https://github.com/Cyril5/clight-game-maker/wiki/Les-Etats-d'Automates-Finis)
