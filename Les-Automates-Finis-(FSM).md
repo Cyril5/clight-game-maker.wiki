@@ -45,6 +45,20 @@ A la suite vous pourrez rajouter des FSM sur le même objet est décidé celle q
 
 Dans la version Alpha 0.1.0 vous pouvez programmer trois FSM States, celui qui est sélectionné est "State A" de l'objet "Player Car".
 
+## Le code de base d'un FSM State
+
+Comme indiqué plus haut vous devez au moins utiliser les évenements et onStartState(), onUpdateState(), onExitState(), pour pouvoir donner des ordres à votre objet.
+
 ![image](https://user-images.githubusercontent.com/73618602/177726276-3a548c03-5405-4bb7-abbe-4ab894b25ad1.png)
 
 Ajoutez les trois premier évenements de la catégorie **"FSM State"** dans l'espace de travail des blocks
+
+`this.onEnterState = ()=> {
+}
+
+this.onUpdateState = ()=> {
+}
+
+this.onExitState = ()=> {
+}
+`
