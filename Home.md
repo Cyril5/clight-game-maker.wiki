@@ -26,6 +26,9 @@ Pour informations : le script start lance la commande `electron .`
 ## TODO List & Road Map
 Vous pouvez suivre l'avancé du projet sur [Trello](https://trello.com/invite/b/pmIEW7yd/bd11b08e4cae7693f1d6b1b1345d55a9/lusine-game-maker-clight-javascirpt-game-maker)
 
+## Informations
+La voiture sur la version Alpha 0.1.0 vient du projet [Traffic Run Game with Three.js](https://codepen.io/HunorMarton/full/ExNzWqm) de HunorMarton.
+
 
 ## Version Actuelle (NON STABLE)
 Alpha 0.1.0
