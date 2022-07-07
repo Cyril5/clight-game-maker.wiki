@@ -43,6 +43,8 @@ A la suite vous pourrez rajouter des FSM sur le même objet est décidé celle q
 
 ## Ajouter un état sur la FSM de l'objet
 
-![image](https://user-images.githubusercontent.com/73618602/177556544-29ecd390-074d-4fff-90f1-7fcc23bb9967.png)
+Dans la version Alpha 0.1.0 vous pouvez programmer trois FSM States, celui qui est sélectionné est "State A" de l'objet "Player Car".
 
+![image](https://user-images.githubusercontent.com/73618602/177726276-3a548c03-5405-4bb7-abbe-4ab894b25ad1.png)
 
+Ajoutez les trois premier évenements de la catégorie **"FSM State"** dans l'espace de travail des blocks
