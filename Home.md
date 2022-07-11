@@ -30,7 +30,7 @@ Vous pouvez suivre l'avancé du projet sur [Trello](https://trello.com/invite/b/
 La voiture sur la version Alpha 0.1.0 vient du projet [Traffic Run Game with Three.js](https://codepen.io/HunorMarton/full/ExNzWqm) de HunorMarton.
 
 
-## Version Actuelle (NON STABLE)
-Alpha 0.1.0
+## Version Actuelle
+Alpha 0.1.1
 
 Pour toutes signalement de problèmes ou bugs je vous invite à créer une issue ici : https://github.com/Cyril5/clight-game-maker/issues
